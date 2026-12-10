@@ -1,0 +1,4 @@
+# local settings and run state
+config.ps1
+tidy.log
+last-run.txt
